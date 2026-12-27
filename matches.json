@@ -3,6 +3,31 @@
  "site": "https://needs-meet-tech.github.io/",
  "matches": [
   {
+   "id": 13,
+   "strength": 3,
+   "need": {
+    "source": "Enterprise Europe Network",
+    "country": "Hungary",
+    "owner": "Hungarian garden retail chain (name not published)",
+    "title": "Garden tools and irrigation supplier wanted",
+    "title_zh": "找園藝工具與灌溉用品供應商",
+    "deadline": "2027-09-17",
+    "url": "https://een.ec.europa.eu/partnering-opportunities/hungarian-retail-garden-centre-and-farm-supply-company-seeks-international"
+   },
+   "technology": {
+    "unit": "Gui Yo Industrial (Changhua)",
+    "name": "Garden watering, drip irrigation and hand tools",
+    "name_zh": "園藝澆水、滴灌與手工具",
+    "year_roc": "",
+    "maturity": "commercial production",
+    "contact": "04-7360175",
+    "url": "https://www.guiyoco.com/product"
+   },
+   "why": "The request names EU and East Asian suppliers. This maker covers tools, irrigation and growing accessories, and most stock items start at 1–20 pieces.",
+   "check_first": "Still unknown: declarations of conformity and PPWR packaging data, own-brand minimum order, and whether plant supports are available.",
+   "page": "https://needs-meet-tech.github.io/track.html#m13"
+  },
+  {
    "id": 12,
    "strength": 2,
    "need": {
@@ -24,7 +49,7 @@
     "url": "https://www.tewei.com.tw/zh/profile.html"
    },
    "why": "They want a manufacturer working to DIN 3110 and DIN 3113. This one forges in-house and lists both types.",
-   "check_first": "Still unknown: largest size, minimum order, DIN test reports, EU GPSR paperwork, steel grade and heat treatment.",
+   "check_first": "Still unknown: largest size, whether large sizes come in Form B, minimum order, DIN test reports, EU GPSR paperwork, steel grade and heat treatment.",
    "page": "https://needs-meet-tech.github.io/track.html#m12"
   },
   {

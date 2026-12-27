@@ -79,27 +79,27 @@
   },
   {
    "id": 4,
-   "strength": 3,
+   "strength": 2,
    "need": {
     "source": "Enterprise Europe Network",
     "country": "Switzerland",
-    "owner": "Organisation in Switzerland",
-    "title": "Rubber product makers wanted to co-scale devulcanization",
-    "title_zh": "找橡膠製品廠共同放大脫硫回收製程",
+    "owner": "Swiss startup (name not published)",
+    "title": "Rubber product makers wanted to try a devulcanization additive",
+    "title_zh": "找橡膠製品廠，試用脫硫藥劑",
     "deadline": "2027-06-08",
     "url": "https://een.ec.europa.eu/partnering-opportunities/manufacturers-rubber-products-sought-co-development-sustainable-and"
    },
    "technology": {
-    "unit": "ITRI Materials & Chemical Labs",
-    "name": "Rubber circular material development and evaluation",
-    "name_zh": "橡膠循環材料開發與應用評估技術",
-    "year_roc": "110",
-    "maturity": "lab stage",
-    "contact": "吳志宏 06-6939423",
-    "url": "https://www.moea.gov.tw/mns/doit/bulletin/PatentTech.aspx?kind=T&menu_id=42393&pt_id=25563"
+    "unit": "Young Jean Roller Technology",
+    "name": "Rubber roller maker that has used recycled rubber in its compound",
+    "name_zh": "橡膠滾輪製造，配方用過再生膠",
+    "year_roc": "",
+    "maturity": "commercial production",
+    "contact": "04-2522-7968",
+    "url": "https://www.youngjean.com.tw/"
    },
-   "why": "Both sides use the same method: twin-screw mechanochemical devulcanization. Taiwan has many rubber product makers.",
-   "check_first": "The Taiwan technology is still at lab stage; both sides are before scale-up.",
+   "why": "The Swiss side needs a maker with machines and a willingness to test. This one has worked with recycled devulcanized rubber and has its own lab.",
+   "check_first": "The listing gives partner size as \"SME <=10\", so check whether larger makers qualify. Ingredients, suitable rubbers and trial costs are not stated.",
    "page": "https://needs-meet-tech.github.io/track.html#m4"
   },
   {
@@ -154,7 +154,7 @@
   },
   {
    "id": 7,
-   "strength": 2,
+   "strength": 1,
    "need": {
     "source": "Enterprise Europe Network",
     "country": "Italy",
@@ -174,7 +174,7 @@
     "url": "https://www.moea.gov.tw/mns/doit/bulletin/PatentTech.aspx?kind=T&menu_id=42393&pt_id=46338"
    },
    "why": "Turning metal in wastewater into ink feedstock is one upgrade route they are looking for.",
-   "check_first": "Metal type and powder form must match first.",
+   "check_first": "They already have the wastewater recovery part and want powder processing (milling, reduction, coating, purification). This technology covers only part of that; ask first.",
    "page": "https://needs-meet-tech.github.io/track.html#m7"
   },
   {

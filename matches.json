@@ -1,0 +1,256 @@
+{
+ "updated": "2026-12-28",
+ "site": "https://needs-meet-tech.github.io/",
+ "matches": [
+  {
+   "id": 1,
+   "strength": 3,
+   "need": {
+    "source": "WIPO GREEN",
+    "country": "China",
+    "owner": "Zhejiang Eno Environmental Protection",
+    "title": "Low-carbon treatment for high-ammonia, low-C/N industrial wastewater",
+    "title_zh": "高氨氮、低碳氮比工業廢水低碳處理",
+    "deadline": "2027-12-30",
+    "url": "https://wipogreen.wipo.int/wipogreen-database/articles/180365"
+   },
+   "technology": {
+    "unit": "ITRI",
+    "name": "Fast large-scale cultivation of anammox bacteria",
+    "name_zh": "厭氧氨氧化菌大量快速培養技術",
+    "year_roc": "111",
+    "maturity": "pilot production",
+    "contact": "林翰璘 03-5732989",
+    "url": "https://www.moea.gov.tw/mns/doit/bulletin/PatentTech.aspx?kind=T&menu_id=42393&pt_id=38505"
+   },
+   "why": "The three pains they list (slow growth, slow start, wash-out) are exactly what this technology targets.",
+   "check_first": "Licensing government-funded results to mainland China needs a check with Taiwan's Ministry of Economic Affairs first.",
+   "page": "https://needs-meet-tech.github.io/track.html#m1"
+  },
+  {
+   "id": 2,
+   "strength": 3,
+   "need": {
+    "source": "Enterprise Europe Network",
+    "country": "Belgium",
+    "owner": "Organisation in Belgium",
+    "title": "Online effluent sensors: TSS, COD, TOC, nitrate",
+    "title_zh": "放流水線上感測：TSS、COD、TOC、硝酸鹽",
+    "deadline": "2027-05-21",
+    "url": "https://een.ec.europa.eu/partnering-opportunities/seeking-partners-and-feedback-online-sensor-technologies-wastewater"
+   },
+   "technology": {
+    "unit": "ITRI",
+    "name": "Multi-component optical real-time water quality monitoring",
+    "name_zh": "多成分光學式水質即時監測技術",
+    "year_roc": "111",
+    "maturity": "pilot production",
+    "contact": "朱振華 03-5918531",
+    "url": "https://www.moea.gov.tw/mns/doit/bulletin/PatentTech.aspx?kind=T&menu_id=42393&pt_id=38433"
+   },
+   "why": "The COD and suspended solids they ask for are covered, and the technology is at pilot production.",
+   "check_first": "TOC and nitrate are not in the Taiwan spec; ask whether they can be added. EEN is back online on 4 January.",
+   "page": "https://needs-meet-tech.github.io/track.html#m2"
+  },
+  {
+   "id": 3,
+   "strength": 3,
+   "need": {
+    "source": "Enterprise Europe Network",
+    "country": "Moldova",
+    "owner": "Metal structure manufacturer in Moldova",
+    "title": "Adopting robotic and laser welding",
+    "title_zh": "導入機器人與雷射銲接",
+    "deadline": "2027-10-08",
+    "url": "https://een.ec.europa.eu/partnering-opportunities/technology-and-know-how-partnership-robotic-and-laser-welding-metal"
+   },
+   "technology": {
+    "unit": "ITRI South",
+    "name": "Wire-feed laser welding for steel structures",
+    "name_zh": "鋼構送線填料雷射銲接技術",
+    "year_roc": "113",
+    "maturity": "pilot production",
+    "contact": "王雍行 06-6939043",
+    "url": "https://www.moea.gov.tw/mns/doit/bulletin/PatentTech.aspx?kind=T&menu_id=42393&pt_id=43820"
+   },
+   "why": "They want adoption plus training, which a Taiwan institute and an implementation partner can deliver together.",
+   "check_first": "Their budget is unknown; remote adoption must include travel costs.",
+   "page": "https://needs-meet-tech.github.io/track.html#m3"
+  },
+  {
+   "id": 4,
+   "strength": 3,
+   "need": {
+    "source": "Enterprise Europe Network",
+    "country": "Switzerland",
+    "owner": "Organisation in Switzerland",
+    "title": "Rubber product makers wanted to co-scale devulcanization",
+    "title_zh": "找橡膠製品廠共同放大脫硫回收製程",
+    "deadline": "2027-06-08",
+    "url": "https://een.ec.europa.eu/partnering-opportunities/manufacturers-rubber-products-sought-co-development-sustainable-and"
+   },
+   "technology": {
+    "unit": "ITRI Materials & Chemical Labs",
+    "name": "Rubber circular material development and evaluation",
+    "name_zh": "橡膠循環材料開發與應用評估技術",
+    "year_roc": "110",
+    "maturity": "lab stage",
+    "contact": "吳志宏 06-6939423",
+    "url": "https://www.moea.gov.tw/mns/doit/bulletin/PatentTech.aspx?kind=T&menu_id=42393&pt_id=25563"
+   },
+   "why": "Both sides use the same method: twin-screw mechanochemical devulcanization. Taiwan has many rubber product makers.",
+   "check_first": "The Taiwan technology is still at lab stage; both sides are before scale-up.",
+   "page": "https://needs-meet-tech.github.io/track.html#m4"
+  },
+  {
+   "id": 5,
+   "strength": 3,
+   "need": {
+    "source": "WIPO GREEN",
+    "country": "China",
+    "owner": "Zhejiang Dongjin New Material",
+    "title": "Durable fluorine-free water repellent + high bio-based recycled fabric",
+    "title_zh": "耐久無氟撥水整理＋高比例生質回收布",
+    "deadline": null,
+    "url": "https://wipogreen.wipo.int/wipogreen-database/articles/180428"
+   },
+   "technology": {
+    "unit": "Taiwan Textile Research Institute",
+    "name": "Bio-based fluorine-free water repellent (also: durable recoverable fluorine-free repellent)",
+    "name_zh": "生質無氟撥水材料技術（另有長效可回復無氟撥水劑）",
+    "year_roc": "111",
+    "maturity": "lab stage",
+    "contact": "徐妙菁 02-22670321",
+    "url": "https://www.moea.gov.tw/mns/doit/bulletin/PatentTech.aspx?kind=T&menu_id=42393&pt_id=39049"
+   },
+   "why": "Both conditions, fluorine-free and bio-based, sit with the same contact person in Taiwan.",
+   "check_first": "Same mainland-licensing check as card 1; a Taiwan mill trial may be faster.",
+   "page": "https://needs-meet-tech.github.io/track.html#m5"
+  },
+  {
+   "id": 6,
+   "strength": 2,
+   "need": {
+    "source": "WIPO GREEN",
+    "country": "China",
+    "owner": "Noah Cooling SciTech (Zhejiang)",
+    "title": "High-performance liquid cooling media",
+    "title_zh": "高效能液冷介質",
+    "deadline": "2028-12-30",
+    "url": "https://wipogreen.wipo.int/wipogreen-database/articles/180429"
+   },
+   "technology": {
+    "unit": "ITRI",
+    "name": "Non-fluorinated single-phase coolant",
+    "name_zh": "非氟系單相冷卻液技術",
+    "year_roc": "111",
+    "maturity": "prototype",
+    "contact": "鄭志龍 03-5914140",
+    "url": "https://www.moea.gov.tw/mns/doit/bulletin/PatentTech.aspx?kind=T&menu_id=42393&pt_id=38405"
+   },
+   "why": "They are stuck with fluorinated fluid performance and imports; Taiwan has a fluorine-free route.",
+   "check_first": "The company makes fluorinated fluid and may not want to replace its own product.",
+   "page": "https://needs-meet-tech.github.io/track.html#m6"
+  },
+  {
+   "id": 7,
+   "strength": 2,
+   "need": {
+    "source": "Enterprise Europe Network",
+    "country": "Italy",
+    "owner": "Circular-economy company in Italy",
+    "title": "Turning metal powder recovered from wastewater into high-value material",
+    "title_zh": "把廢水回收的金屬粉末變成高價材料",
+    "deadline": "2027-11-10",
+    "url": "https://een.ec.europa.eu/partnering-opportunities/italian-circular-economy-company-seeks-technology-partners-convert-metal"
+   },
+   "technology": {
+    "unit": "ITRI Materials & Chemical Labs",
+    "name": "Valuable-resource recovery from harsh metal process water",
+    "name_zh": "高嚴苛金屬製程水中有價資源循環系統",
+    "year_roc": "114",
+    "maturity": "pilot production",
+    "contact": "杜子邦 03-5732408",
+    "url": "https://www.moea.gov.tw/mns/doit/bulletin/PatentTech.aspx?kind=T&menu_id=42393&pt_id=46338"
+   },
+   "why": "Turning metal in wastewater into ink feedstock is one upgrade route they are looking for.",
+   "check_first": "Metal type and powder form must match first.",
+   "page": "https://needs-meet-tech.github.io/track.html#m7"
+  },
+  {
+   "id": 8,
+   "strength": 2,
+   "need": {
+    "source": "WIPO GREEN",
+    "country": "China",
+    "owner": "Zhejiang Qicai ECO Technology",
+    "title": "Corrosion-resistant materials for wet air oxidation equipment",
+    "title_zh": "濕式氧化設備用耐蝕材料",
+    "deadline": null,
+    "url": "https://wipogreen.wipo.int/wipogreen-database/articles/180364"
+   },
+   "technology": {
+    "unit": "ITRI Materials & Chemical Labs",
+    "name": "Equipment corrosion-resistant material development and evaluation",
+    "name_zh": "設備耐蝕材料開發與應用評估技術",
+    "year_roc": "112",
+    "maturity": "lab stage",
+    "contact": "呂駿嶸 03-5914141",
+    "url": "https://www.moea.gov.tw/mns/doit/bulletin/PatentTech.aspx?kind=T&menu_id=42393&pt_id=40563"
+   },
+   "why": "The same unit offers equipment corrosion testing, so testing can be sold before any licence.",
+   "check_first": "The Taiwan spec is for molten salt, not wet oxidation; the method is only similar.",
+   "page": "https://needs-meet-tech.github.io/track.html#m8"
+  },
+  {
+   "id": 9,
+   "strength": 1,
+   "need": {
+    "source": "Enterprise Europe Network",
+    "country": "Austria",
+    "owner": "Company in Austria",
+    "title": "Less flocculant and lower sludge water content",
+    "title_zh": "減少絮凝劑用量與污泥含水",
+    "deadline": "2027-08-26",
+    "url": "https://een.ec.europa.eu/partnering-opportunities/austrian-company-looking-expertise-reducing-flocculants-and-water-content"
+   },
+   "technology": {
+    "unit": "ITRI Materials & Chemical Labs",
+    "name": "Ultrasonic sludge reduction",
+    "name_zh": "超音波污泥減量技術",
+    "year_roc": "114",
+    "maturity": "not stated",
+    "contact": "陳幸德 03-5732651",
+    "url": "https://www.moea.gov.tw/mns/doit/bulletin/PatentTech.aspx?kind=T&menu_id=42393&pt_id=45891"
+   },
+   "why": "Half the sludge means less dewatering chemical, but their question is why dosage swings.",
+   "check_first": "Not a precise match; a backup only.",
+   "page": "https://needs-meet-tech.github.io/track.html#m9"
+  },
+  {
+   "id": 10,
+   "strength": 1,
+   "need": {
+    "source": "WIPO GREEN",
+    "country": "China",
+    "owner": "Zhejiang Youyi Feinuo Umbrella",
+    "title": "Replacing EPE/EPS foam in export packaging",
+    "title_zh": "取代 EPE／EPS 的出口包材",
+    "deadline": null,
+    "url": "https://wipogreen.wipo.int/wipogreen-database/articles/180366"
+   },
+   "technology": {
+    "unit": "ITRI Materials & Chemical Labs",
+    "name": "High-cushioning bio-based composite foam",
+    "name_zh": "高緩衝生質複合材料與應用技術",
+    "year_roc": "106",
+    "maturity": "pilot production",
+    "contact": "廖聖茹 03-5732454",
+    "url": "https://www.moea.gov.tw/mns/doit/bulletin/PatentTech.aspx?kind=T&menu_id=42393&pt_id=28331"
+   },
+   "why": "Every Taiwan exporter to the EU faces the same packaging rule.",
+   "check_first": "The technology dates from 2017 and was made for shoe parts; ask whether it is still offered.",
+   "page": "https://needs-meet-tech.github.io/track.html#m10"
+  }
+ ]
+}

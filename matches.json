@@ -251,6 +251,31 @@
    "why": "Every Taiwan exporter to the EU faces the same packaging rule.",
    "check_first": "The technology dates from 2017 and was made for shoe parts; ask whether it is still offered.",
    "page": "https://needs-meet-tech.github.io/track.html#m10"
+  },
+  {
+   "id": 11,
+   "strength": 2,
+   "need": {
+    "source": "WIPO GREEN",
+    "country": "China",
+    "owner": "Guangzhou Zhanhong Metal Technology (posted by an IP institute)",
+    "title": "Blisters on powder-coated sand castings",
+    "title_zh": "砂鑄件噴粉後塗層起泡",
+    "deadline": null,
+    "url": "https://wipogreen.wipo.int/wipogreen-database/articles/179842"
+   },
+   "technology": {
+    "unit": "Hantai Impregnation (Taoyuan)",
+    "name": "Vacuum impregnation that seals casting pores",
+    "name_zh": "真空含浸封孔",
+    "year_roc": "",
+    "maturity": "commercial service",
+    "contact": "03-3790716",
+    "url": "https://www.hantaitech.com/impregnated"
+   },
+   "why": "They link the blisters to casting pores; impregnation seals the pores before coating.",
+   "check_first": "The root cause is not confirmed. Look at photos and a cross-section first; pre-treatment or curing temperature could also be to blame.",
+   "page": "https://needs-meet-tech.github.io/track.html#m11"
   }
  ]
 }

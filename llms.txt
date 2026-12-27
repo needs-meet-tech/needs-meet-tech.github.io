@@ -1,7 +1,7 @@
 # Needs Meet Tech
 
-> Weekly match cards: open technology needs (WIPO GREEN, Enterprise Europe Network) matched to licensable Taiwan technologies (MOEA list), each with a call kit.
+> Match cards, checked daily: open technology needs (WIPO GREEN, Enterprise Europe Network) matched to licensable Taiwan technologies (MOEA list), each with a call kit.
 
-- [Match cards](https://needs-meet-tech.github.io/track.html): 10 cards, updated 2026-12-28
+- [Match cards](https://needs-meet-tech.github.io/track.html): 11 cards, updated 2026-12-28
 - [matches.json](https://needs-meet-tech.github.io/matches.json): machine-readable list
 - [Contact](https://b2bworks.ai/)
